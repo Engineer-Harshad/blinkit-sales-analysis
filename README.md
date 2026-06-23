@@ -38,6 +38,8 @@ This set of 7 breakdowns was built out fully for 3 of the 4 KPIs (Total Sales, A
 
 Each page shares the same filter panel (Outlet Size, Outlet Location, Item Type), independently scoped, filtering one page never changes the numbers on another.
 
+Note: GitHub can't render interactive Excel features. Download dashboard/blinkit-data-analysis.xlsx and open in Excel to use the slicers yourself, the screenshots above are static snapshots of the same dashboard.
+
 ## Key Insights
 
 **1. More sales usually just means more transactions, not higher prices.**
